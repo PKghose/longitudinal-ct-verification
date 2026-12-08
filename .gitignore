@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+verification/data/
+verification/results/
+verification/model_audit_runtime/
+/runs/
+*.gguf
+*.nii
+*.nii.gz
+*.dcm
+*.zip
+*.log
+*.pdf
+*.tex
+.env

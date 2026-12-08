@@ -1,0 +1,452 @@
+{
+  "pairs": 76,
+  "expected_pairs": 76,
+  "patients": 12,
+  "models": [
+    {
+      "mode": "scoped",
+      "model": "CNN",
+      "seed": 11,
+      "both_images": {
+        "correct": 68,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 68,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.4657534246575342
+      },
+      "current_only": {
+        "correct": 70,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 70,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.4794520547945205
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": -0.0136986301369863,
+        "patient_bootstrap_percentile_interval": [
+          -0.041666666666666664,
+          0.0
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "by_region": {
+        "abdomen": {
+          "correct": 54,
+          "pairs": 57,
+          "growth_correct": 0,
+          "growth_total": 3,
+          "no_growth_correct": 54,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.5
+        },
+        "thorax": {
+          "correct": 14,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 14,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    },
+    {
+      "mode": "scoped",
+      "model": "CNN",
+      "seed": 23,
+      "both_images": {
+        "correct": 54,
+        "pairs": 76,
+        "growth_correct": 1,
+        "growth_total": 3,
+        "no_growth_correct": 53,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.5296803652968036
+      },
+      "current_only": {
+        "correct": 54,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 54,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.3698630136986301
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": 0.1598173515981735,
+        "patient_bootstrap_percentile_interval": [
+          -0.04013709677419355,
+          0.2736318707810994
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "by_region": {
+        "abdomen": {
+          "correct": 43,
+          "pairs": 57,
+          "growth_correct": 1,
+          "growth_total": 3,
+          "no_growth_correct": 42,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.5555555555555556
+        },
+        "thorax": {
+          "correct": 11,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 11,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    },
+    {
+      "mode": "scoped",
+      "model": "ViT",
+      "seed": 11,
+      "both_images": {
+        "correct": 65,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 65,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.4452054794520548
+      },
+      "current_only": {
+        "correct": 63,
+        "pairs": 76,
+        "growth_correct": 2,
+        "growth_total": 3,
+        "no_growth_correct": 61,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.7511415525114156
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": -0.3059360730593607,
+        "patient_bootstrap_percentile_interval": [
+          -0.5057471264367817,
+          0.0744529043969343
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "by_region": {
+        "abdomen": {
+          "correct": 54,
+          "pairs": 57,
+          "growth_correct": 0,
+          "growth_total": 3,
+          "no_growth_correct": 54,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.5
+        },
+        "thorax": {
+          "correct": 11,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 11,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    },
+    {
+      "mode": "scoped",
+      "model": "ViT",
+      "seed": 23,
+      "both_images": {
+        "correct": 62,
+        "pairs": 76,
+        "growth_correct": 2,
+        "growth_total": 3,
+        "no_growth_correct": 60,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.7442922374429224
+      },
+      "current_only": {
+        "correct": 71,
+        "pairs": 76,
+        "growth_correct": 2,
+        "growth_total": 3,
+        "no_growth_correct": 69,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.8059360730593608
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": -0.06164383561643835,
+        "patient_bootstrap_percentile_interval": [
+          -0.11953699810805128,
+          -0.02247191011235955
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "by_region": {
+        "abdomen": {
+          "correct": 48,
+          "pairs": 57,
+          "growth_correct": 2,
+          "growth_total": 3,
+          "no_growth_correct": 46,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.7592592592592593
+        },
+        "thorax": {
+          "correct": 14,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 14,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    },
+    {
+      "mode": "measurement",
+      "model": "CNN",
+      "seed": 11,
+      "both_images": {
+        "correct": 54,
+        "pairs": 76,
+        "growth_correct": 1,
+        "growth_total": 3,
+        "no_growth_correct": 53,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.5296803652968036
+      },
+      "current_only": {
+        "correct": 73,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 73,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.5
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": 0.02968036529680365,
+        "patient_bootstrap_percentile_interval": [
+          -0.17676767676767677,
+          0.4076145224171541
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "exploratory_fixed_current_shrinkage": {
+        "cases": 7,
+        "patients": 3,
+        "both_comparisons_correct": 1
+      },
+      "unique_measurement_mae_mm": 16.700884329306113,
+      "unique_measurements": 74,
+      "by_region": {
+        "abdomen": {
+          "correct": 38,
+          "pairs": 57,
+          "growth_correct": 1,
+          "growth_total": 3,
+          "no_growth_correct": 37,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.5092592592592593
+        },
+        "thorax": {
+          "correct": 16,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 16,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    },
+    {
+      "mode": "measurement",
+      "model": "CNN",
+      "seed": 23,
+      "both_images": {
+        "correct": 63,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 63,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.4315068493150685
+      },
+      "current_only": {
+        "correct": 73,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 73,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.5
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": -0.0684931506849315,
+        "patient_bootstrap_percentile_interval": [
+          -0.1452859237536657,
+          -0.012987012987012988
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "exploratory_fixed_current_shrinkage": {
+        "cases": 7,
+        "patients": 3,
+        "both_comparisons_correct": 1
+      },
+      "unique_measurement_mae_mm": 15.501433501372466,
+      "unique_measurements": 74,
+      "by_region": {
+        "abdomen": {
+          "correct": 48,
+          "pairs": 57,
+          "growth_correct": 0,
+          "growth_total": 3,
+          "no_growth_correct": 48,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.4444444444444444
+        },
+        "thorax": {
+          "correct": 15,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 15,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    },
+    {
+      "mode": "measurement",
+      "model": "ViT",
+      "seed": 11,
+      "both_images": {
+        "correct": 73,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 73,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.5
+      },
+      "current_only": {
+        "correct": 73,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 73,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.5
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": 0.0,
+        "patient_bootstrap_percentile_interval": [
+          0.0,
+          0.0
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "exploratory_fixed_current_shrinkage": {
+        "cases": 7,
+        "patients": 3,
+        "both_comparisons_correct": 0
+      },
+      "unique_measurement_mae_mm": 16.439856413248425,
+      "unique_measurements": 74,
+      "by_region": {
+        "abdomen": {
+          "correct": 54,
+          "pairs": 57,
+          "growth_correct": 0,
+          "growth_total": 3,
+          "no_growth_correct": 54,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.5
+        },
+        "thorax": {
+          "correct": 19,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 19,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    },
+    {
+      "mode": "measurement",
+      "model": "ViT",
+      "seed": 23,
+      "both_images": {
+        "correct": 72,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 72,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.4931506849315068
+      },
+      "current_only": {
+        "correct": 73,
+        "pairs": 76,
+        "growth_correct": 0,
+        "growth_total": 3,
+        "no_growth_correct": 73,
+        "no_growth_total": 73,
+        "balanced_accuracy": 0.5
+      },
+      "paired_gain_over_current_only": {
+        "balanced_accuracy_difference": -0.00684931506849315,
+        "patient_bootstrap_percentile_interval": [
+          -0.024193548387096774,
+          0.0
+        ],
+        "draws_with_both_classes": 4464
+      },
+      "exploratory_fixed_current_shrinkage": {
+        "cases": 7,
+        "patients": 3,
+        "both_comparisons_correct": 0
+      },
+      "unique_measurement_mae_mm": 15.922447926289326,
+      "unique_measurements": 74,
+      "by_region": {
+        "abdomen": {
+          "correct": 54,
+          "pairs": 57,
+          "growth_correct": 0,
+          "growth_total": 3,
+          "no_growth_correct": 54,
+          "no_growth_total": 54,
+          "balanced_accuracy": 0.5
+        },
+        "thorax": {
+          "correct": 18,
+          "pairs": 19,
+          "growth_correct": 0,
+          "growth_total": 0,
+          "no_growth_correct": 18,
+          "no_growth_total": 19,
+          "balanced_accuracy": null
+        }
+      }
+    }
+  ],
+  "always_no_growth": {
+    "correct": 73,
+    "pairs": 76,
+    "growth_correct": 0,
+    "growth_total": 3,
+    "no_growth_correct": 73,
+    "no_growth_total": 73,
+    "balanced_accuracy": 0.5
+  }
+}

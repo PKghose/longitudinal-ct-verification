@@ -1,0 +1,70 @@
+{
+  "source": "https://zenodo.org/records/17788162",
+  "prior_image": "../input/prior.png",
+  "current_image": "../input/current.png",
+  "prior_mm": 52.0,
+  "current_mm": 73.0,
+  "reference": 1,
+  "labels": {
+    "0": "no growth",
+    "1": "growth"
+  },
+  "predictions": [
+    {
+      "objective": "scoped",
+      "model": "CNN",
+      "seed": 11,
+      "prediction": 0,
+      "duplicated_current_prediction": 0
+    },
+    {
+      "objective": "scoped",
+      "model": "CNN",
+      "seed": 23,
+      "prediction": 0,
+      "duplicated_current_prediction": 0
+    },
+    {
+      "objective": "scoped",
+      "model": "ViT",
+      "seed": 11,
+      "prediction": 0,
+      "duplicated_current_prediction": 0
+    },
+    {
+      "objective": "scoped",
+      "model": "ViT",
+      "seed": 23,
+      "prediction": 0,
+      "duplicated_current_prediction": 0
+    },
+    {
+      "objective": "measurement",
+      "model": "CNN",
+      "seed": 11,
+      "prediction": 1,
+      "duplicated_current_prediction": 0
+    },
+    {
+      "objective": "measurement",
+      "model": "CNN",
+      "seed": 23,
+      "prediction": 0,
+      "duplicated_current_prediction": 0
+    },
+    {
+      "objective": "measurement",
+      "model": "ViT",
+      "seed": 11,
+      "prediction": 0,
+      "duplicated_current_prediction": 0
+    },
+    {
+      "objective": "measurement",
+      "model": "ViT",
+      "seed": 23,
+      "prediction": 0,
+      "duplicated_current_prediction": 0
+    }
+  ]
+}
